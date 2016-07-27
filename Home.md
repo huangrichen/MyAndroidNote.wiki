@@ -1,5 +1,5 @@
 Service的创建
-   ``@Override
+`   @Override
     public void onCreate(Bundle savedInstanceState) {
         super.onCreate(savedInstanceState);
         setContentView(R.layout.main);
@@ -13,4 +13,4 @@ Service的创建
         buttonBind.setOnClickListener(this);
         buttonUnbind.setOnClickListener(this);
         buttonCount.setOnClickListener(this);
-    }
+    }`
